@@ -1,0 +1,7 @@
+RewriteEngine On
+ErrorDocument 404 /404.html
+RewriteEngine On 
+RewriteCond %{SERVER_PORT} 80
+RewriteCond %{HTTP_HOST} ^(www\.)?panditnandhaji\.com
+RewriteRule ^(.*)$ https://www.panditnandhaji.com/$1 [R,L]
+
